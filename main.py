@@ -15,7 +15,7 @@ import os
 TEXT = (
     "BTC/USD closes tomorrow at $48,000: Nov core CPI printed 0.2% as forecast "
     "on Dec 10, after three straight days of FBTC-led ETF inflows ended Dec 9."
-)
+)  # exact-close call: realized Dec 10 print, no conditional hedge
 
 
 def main() -> None:
